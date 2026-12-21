@@ -14,6 +14,7 @@
   <a target="_blank" href="https://maslink.hocgin.top/?id=6762222185" title="FoxFeed: RSS Reader"><img alt="FoxFeed: RSS Reader" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/85/a6/4085a6ee-de31-90e5-9e72-2650a7308ecf/Placeholder.mill/100x100Icon.ApSiOS01-75.webp"></a>
   <a target="_blank" href="https://maslink.hocgin.top/?id=6777452983" title="Time Flow:Lyubishchev TM"><img alt="Time Flow:Lyubishchev TM" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/9f/e5/d99fe522-ded7-f229-18ed-2a230b578a98/Placeholder.mill/100x100Icon.ApSiOS01-75.webp"></a>
   <a target="_blank" href="https://maslink.hocgin.top/?id=6768043307" title="Cirra Weather: Hourly UV"><img alt="Cirra Weather: Hourly UV" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/c1/41/85c1416a-0982-b240-c650-6ce98a638872/Placeholder.mill/100x100Icon.ApSiOS01-75.webp"></a>
+  <a target="_blank" href="https://maslink.hocgin.top/?id=6757922079" title="Earth Time - Clock and Weather"><img alt="Earth Time - Clock and Weather" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/56/ed/a156edb7-94eb-27a1-7cd4-0deb2724ef20/Placeholder.mill/100x100Icon.ApSwOS01-75.webp"></a>
 </div>
 <!-- APPSTORE_HTML_END -->
 
