@@ -16,6 +16,7 @@
   <a target="_blank" href="https://maslink.hocgin.top/?id=6768043307" title="Cirra Weather: Hourly UV"><img alt="Cirra Weather: Hourly UV" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/c1/41/85c1416a-0982-b240-c650-6ce98a638872/Placeholder.mill/100x100Icon.ApSiOS01-75.webp"></a>
   <a target="_blank" href="https://maslink.hocgin.top/?id=6757922079" title="Earth Time - Clock and Weather"><img alt="Earth Time - Clock and Weather" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/56/ed/a156edb7-94eb-27a1-7cd4-0deb2724ef20/Placeholder.mill/100x100Icon.ApSwOS01-75.webp"></a>
   <a target="_blank" href="https://maslink.hocgin.top/?id=6757073999" title="Floating Clock: PiP Stopwatch"><img alt="Floating Clock: PiP Stopwatch" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/5b/b9/265bb9aa-e14d-61ed-8b19-a9247e460b81/Placeholder.mill/100x100Icon.ApSwOS01-75.webp"></a>
+  <a target="_blank" href="https://maslink.hocgin.top/?id=6749814753" title="Echo Isle: White Noise &amp; Sleep"><img alt="Echo Isle: White Noise &amp; Sleep" height="52" width="52" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/2d/7d/f22d7de9-361b-1510-afc4-150a903c27e1/Placeholder.mill/100x100Icon.ApSwOS01-75.webp"></a>
 </div>
 <!-- APPSTORE_HTML_END -->
 
